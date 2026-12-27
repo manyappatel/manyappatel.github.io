@@ -23,7 +23,7 @@ a { color: inherit; text-decoration: none; }
 a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 
 /* Header sits on the satin part of the image */
-.hero { height: 46.5rem; color: #fff; padding: 2.5rem 1.5rem 0; text-shadow: 0 1px 8px rgba(50, 35, 40, .55); }
+.hero { height: 53rem; color: #fff; padding: 2.5rem 1.5rem 0; text-shadow: 0 1px 8px rgba(50, 35, 40, .55); }
 @media (min-width: 761px) {
   html { font-size: calc(100vw / 85.375); }
 }
@@ -57,7 +57,7 @@ h1 { font-size: 5.6rem; line-height: 1.05; margin-bottom: 2.25rem; }
 
 /* Sections */
 main { width: 100%; max-width: 80.6rem; margin: 0 auto; padding: 0 1.75rem; }
-section { padding-top: 4.6rem; }
+section { padding-top: 3.5rem; }
 section:first-child { padding-top: 1rem; }
 h2 { text-align: center; font-size: 3.2rem; margin-bottom: 2.25rem; }
 
@@ -128,8 +128,8 @@ footer {
 
 @media (max-width: 760px) {
   /* Same single image, scaled to the page height and centred */
-  .page { min-height: 2010px; background-size: auto 100%; }
-  .hero { height: 575px; text-align: center; padding-top: 20px; }
+  .page { min-height: 2065px; background-size: auto 100%; }
+  .hero { height: 645px; text-align: center; padding-top: 20px; }
   .eyebrow { font-size: 1.1rem; margin-bottom: 12px; }
   .hero-inner { grid-template-columns: 1fr; gap: 14px; }
   .portrait { width: 190px; margin: auto; }
@@ -138,7 +138,8 @@ footer {
   .buttons { justify-content: center; gap: 10px; }
   .btn { padding: 12px 14px; font-size: .8rem; letter-spacing: .1em; }
   main { padding: 0 20px; }
-  section { padding-top: 28px; }
+  section { padding-top: 30px; }
+  section:first-child { padding-top: 0; }
   h2 { font-size: 2.2rem; margin-bottom: 18px; }
   .cards { grid-template-columns: 1fr; gap: 14px; }
   .card { display: grid; grid-template-columns: 96px 1fr; column-gap: 14px; align-content: center; text-align: left; padding: 10px; }
